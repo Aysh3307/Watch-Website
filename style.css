@@ -1,0 +1,406 @@
+
+
+.container{
+    width: 100%;
+    background:linear-gradient(rgb(246,254,231),rgb(231,253,245));
+}
+nav{
+    display: flex;
+    width: 80%;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+}
+.aysh{
+    font-size: 40px;
+    font-weight: 700;
+    background: linear-gradient(rgb(19, 1, 1),rgba(18,17,45,0.2));
+    -webkit-background-clip: text;
+    font-family: dancing script,'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav ul li{
+    list-style: none;
+    padding: 14px 16px;
+    font-size: 22px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+nav ul li a{
+    text-decoration: none;
+     color: rgb(19, 1, 1);
+     margin-left: 20px;
+}
+nav ul li a:hover{
+    color: navy;
+    font-weight: 600;
+    
+}
+ header{
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+    margin:  50px auto;
+ }
+
+ header img{
+    width: 450px;
+    
+ }
+ .content h1{
+    font-family: BlinkMacSystemFont, 'Segoe UI', Roboto;
+    font-size: 45px;
+    align-items: center;
+    margin: 50px auto;
+ }
+ .content h2{
+    font-family: dancing script,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.5;
+ }
+ p{
+    color: brown;
+    text-align: left;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+    font-weight: 500;
+ }
+ .btn{
+    align-items: center;
+    padding: 14px 18px;
+    
+ }
+ .btn1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 4px 16px;
+    border-radius: 3px;
+    margin-left: 5px;
+ }
+
+ .btn2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    padding: 4px 16px;
+    border-radius: 3px;
+    margin-left: 5px;
+ }
+ .btn1:hover{
+    background-color: rgba(10, 4, 41, 0.564);
+    color: whitesmoke;
+ }
+
+ .btn2:hover{
+    background-color: rgba(10, 4, 41, 0.564);
+    color: whitesmoke;
+ }
+ .fea h1{
+     text-align: center;
+     font-size: 40px;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ .collect{
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    text-align: center;
+ }
+ .image img{
+   width: 360px;
+   height: 360px;
+   object-fit: contain;
+   display: block;
+   margin: auto;
+ }
+ 
+ .image h2{
+  text-align: center;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+   
+ }
+ .image button{
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 5px;  
+    
+ }
+ .image button:hover{
+    color: whitesmoke;
+     background-color: rgba(10, 4, 41, 0.564);
+ }
+ .pro{
+   background-color: rgb(245, 251, 251);
+   width: 100%;
+ }
+ .pro h1{
+   
+   margin: 50px auto;
+    text-align: center;
+     font-size: 40px;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ 
+
+.contain{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap: 10px;
+   justify-content: space-between;
+   padding: 40px;
+   margin: 40px;
+   text-align: center;
+
+}
+.mah{
+   width: 300px;
+   text-align: center;
+   padding: 10px;
+   border-radius: 10px;
+   background-color: rgb(245, 251, 251);
+   
+}
+.mah img{
+   width: 250px;
+   text-align: center;
+}
+.mah p{
+   text-align: center;
+}
+
+.mah button{
+   color: black;
+   font-weight: 600;
+   padding: 10px 20px;
+   margin-top: 20px;
+   cursor: pointer;
+   border-radius: 40px;
+}
+.mah button:hover{
+   background-color: rgba(10, 4, 41, 0.564);
+    color: whitesmoke;
+}
+.we img{
+   width:400px;
+    margin-left: 40px;
+}
+header{
+   justify-content:space-between;
+}
+.contain h1,h2,p{
+   margin: 50px;
+   
+}
+
+.about-sec{
+   width: 100%;
+}
+.about-sec h1{
+    font-size: 40px;
+    text-align: center;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     margin: 90px ;
+}
+.box1{
+   display: flex;
+   justify-content: space-between;
+   text-align: center; 
+   font-size: 25px;
+   display: flex;
+   
+}
+.div1{
+   width: 600px; 
+   margin-right: 450px;
+}
+
+.div1 h2{
+   text-align: center;
+   margin-left: 40px auto;
+ 
+}
+.div1 p{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-size: 18px;
+   color: black;
+}
+.box1 img{
+   width: 450px;
+
+}
+.box1 p{
+   font-size: 30px;
+   font-family: 'Times New Roman', Times, serif;
+   text-align: center;
+}
+ button{
+   align-items: right;
+   text-align: center;
+    color: black;
+   font-weight: 600;
+   padding: 10px 20px;
+   margin-top: 20px;
+   cursor: pointer;
+   border-radius: 40px;
+}
+button:hover{
+    background-color: rgba(10, 4, 41, 0.564);
+    color: whitesmoke;
+}
+.review{
+    background:linear-gradient(rgb(246,254,231),rgb(231,253,245));
+   padding: 30px;
+   margin-top: 30px ;
+   width: 100%;
+}
+.review h1{
+   text-align: center;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 40px;
+   margin: 50px;
+}
+.so{
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+   width: 100%;
+   flex-wrap: wrap;
+}
+.jiya{
+   width: 300px;
+   min-height: 300px;
+   padding: 30px;
+   background-color: #f5f5f5;
+   border-radius: 10px;
+   text-align: center;
+    box-shadow: 0px 2px 10px lightgray;
+    
+}
+.jiya img{
+   width: 80px;
+   border-radius: 50px;
+}
+.jiya h1{
+   font-size: 20px;
+   margin-top: 10px;
+}
+.stars{
+   color: gold;
+   font-size: 18px;
+   margin: 8px 0;
+}
+
+.jiya p{
+   font-size: 14px;
+   color: black;
+}
+
+.contact{
+
+    background:linear-gradient(rgb(246,254,231),rgb(231,253,245));
+    padding: 20px;
+    width: 100%;
+  
+}
+ h1{
+   text-align: center;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 40px;
+   margin: 50px;
+}
+.cont {
+   width: 400px;
+   margin: auto;
+     background:linear-gradient(rgb(246,254,231),rgb(231,253,245));
+     padding: 30px;
+     border-radius: 12px;
+      border: #a3a1a1 solid;
+}
+.cont form{
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   width: 300px;
+   margin: auto;
+}
+.cont form input,
+.cont form textarea{
+  
+   width: 100%;
+   padding: 5px;
+   font-size: 15px;
+   
+}
+.cont form button{
+   border: none;
+   padding: 12px 14px;
+}
+.rr{
+   display: flex;
+   justify-content: space-around;
+   padding: 40px;
+   margin: 50px auto;
+   margin-top: 100px;
+    background:linear-gradient(rgb(246,254,231),rgb(231,253,245));
+}
+.cate{
+   display: flex;
+   flex-direction: column;
+   min-width: 180px;
+}
+.cate h2{
+   font-size: 29px;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   
+}
+.cate p{
+   font-size: 18px;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   cursor: pointer;
+   color: black;
+}
+.cate p:hover{
+   color: brown
+}
+#s1{
+   text-align: center;
+   font-size: 18px;
+   font-family: dancing,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+@media screen and(max-width: 1024px) {
+
+   nav{
+      width:90%
+   }
+
+   header{
+       width: 90%;
+      flex-direction: column;
+      text-align: center;
+      gap: 30px;
+   }
+   header img{
+      width:350px;
+   }
+   .collect{
+      flex-wrap:wrap;
+      gap: 20px;
+   }
+   .contain{
+      grid-template-columns: repeat(2,1fr);
+      padding: 20px;
+      margin: 20px;
+   }
+   .box1{
+      flex-direction: column;
+      text-align: center;
+   }
+   .div1{
+      width: 100%;
+      margin-right: 0;
+   }
+   .we img{
+      width: 300px;
+   }
+}
